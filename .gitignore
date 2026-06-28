@@ -1,0 +1,28 @@
+powershell -Command "[System.IO.File]::WriteAllText('.gitignore', '
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Rider / VS / VSCode
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.unityproj
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+*.apk
+*.aab
+*.exe
+*.log
+', [System.Text.Encoding]::UTF8)"
